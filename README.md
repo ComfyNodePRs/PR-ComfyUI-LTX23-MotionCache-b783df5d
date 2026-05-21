@@ -2,15 +2,15 @@
 
 LTX-2.3 video workflows for ComfyUI, accelerated with a MotionCache-style sampling path.
 
-本项目是一个独立的 ComfyUI custom node 包，核心思路来自 [MAC-AutoML/MotionCache.git](https://github.com/MAC-AutoML/MotionCache.git)，并针对 LTX-2.3 / ComfyUI 的节点类型、采样流程和 `SamplerCustomAdvanced` 工作流做了重构适配。
+This is a standalone ComfyUI custom node package. Its acceleration design is inspired by [MAC-AutoML/MotionCache.git](https://github.com/MAC-AutoML/MotionCache.git), with the implementation rebuilt for LTX-2.3, ComfyUI node types, LTX sampling flows and `SamplerCustomAdvanced` workflows.
 
-它不会修改其他 LTX 节点包的源码，而是通过 ComfyUI 类型名和对象属性进行兼容：
+It does not modify source code from other LTX node packages. Compatibility is based on ComfyUI type names and runtime object attributes:
 
 - `LTX_TRANSFORMER`
 - `LTX_VIDEO_VAE_ENCODER`
 - `LTX_VIDEO_VAE_DECODER`
 - `LTX_SAMPLING_CONFIG`
-- ComfyUI 原生 `MODEL` 链路
+- Native ComfyUI `MODEL` pipeline
 
 ## Features
 
@@ -154,7 +154,6 @@ Existing advanced sampler path:
 ```text
 LTX model -> Ltx23MotionCacheModelPatch -> Guider -> SamplerCustomAdvanced -> Decode / VideoCombine
 ```
-
 
 ## Included Workflow
 
