@@ -1,0 +1,2 @@
+# No additional pip dependencies.
+# Use this node inside a ComfyUI environment with torch and a compatible LTX-2.3 runtime installed.
